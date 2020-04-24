@@ -23,4 +23,4 @@ Download the following Surrey Face Model files from [eos project page on GitHub]
 
 6. Running the sample application. A prebuilt FaceTrace.exe file is supplied with the NVIDIA SDK. This application uses the video feed from the camera.
 6.1 Open a Command Prompt window.
-6.2 From the samples\FaceTrack folder, execute the run.bat file. (This command launches n OpenCV window with the camera feed and draws a #D face mesh over the largest detected face.
+6.2 From the samples\FaceTrack folder, execute the run.bat file. (This command launches n OpenCV window with the camera feed and draws a 3D face mesh over the largest detected face.
